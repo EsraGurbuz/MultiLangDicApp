@@ -17,9 +17,10 @@ namespace MultiLangDicApp.UI
         {
             InitializeComponent();
 
-            // Injecting singleton instance and mock engine
             _dictionaryService = DictionaryService.Instance;
-            _translationEngine = new MockTranslationEngine();
+
+            // LOOSE COUPLING IN ACTION: Just swap the concrete implementation here!
+            _translationEngine = new MyMemoryTranslationEngine();
         }
 
         /// <summary>
@@ -64,7 +65,7 @@ namespace MultiLangDicApp.UI
         /// <summary>
         /// Event handler for the Translate button click.
         /// </summary>
-        private void btnTranslate_Click(object sender, EventArgs e)
+        private async void btnTranslate_Click(object sender, EventArgs e)
         {
             var sourceLang = cmbSourceLang.SelectedItem as Language;
             var targetLang = cmbTargetLang.SelectedItem as Language;
@@ -76,9 +77,15 @@ namespace MultiLangDicApp.UI
                 return;
             }
 
-            // Delegate operational duty to the engine
-            string result = _translationEngine.Translate(input, sourceLang, targetLang);
+            // Visual Cue: Show loading state so user knows it's fetching data from cloud
+            txtTranslationResult.Text = "Translating via Cloud API...";
+            btnTranslate.Enabled = false;
+
+            // AWAIT non-blocking async operations gracefully
+            string result = await _translationEngine.TranslateAsync(input, sourceLang, targetLang);
+
             txtTranslationResult.Text = result;
+            btnTranslate.Enabled = true; // Restore button control
         }
 
         /// <summary>

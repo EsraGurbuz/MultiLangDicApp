@@ -23,5 +23,15 @@ namespace MultiLangDicApp.Services
             // Example: "hello" -> "hello [translated to tr]"
             return $"{text} [translated to {targetLang.IsoCode.ToUpper()}]";
         }
+
+        /// <summary>
+        /// Asynchronous simulation wrapper that encapsulates the synchronous mock logic.
+        /// </summary>
+        public Task<string> TranslateAsync(string text, Language sourceLang, Language targetLang)
+        {
+            // Task.FromResult wrapped the plain string inside a Task container 
+            // to instantly satisfy the asynchronous contract without spinning up a thread.
+            return Task.FromResult(Translate(text, sourceLang, targetLang));
+        }
     }
 }

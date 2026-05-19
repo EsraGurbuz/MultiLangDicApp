@@ -1,4 +1,5 @@
-﻿using MultiLangDicApp.Core.Models;
+﻿using System.Threading.Tasks;
+using MultiLangDicApp.Core.Models;
 
 namespace MultiLangDicApp.Core.Interfaces
 {
@@ -7,10 +8,12 @@ namespace MultiLangDicApp.Core.Interfaces
     /// </summary>
     public interface ITranslationEngine
     {
-        // Gets the identifier name of the provider (e.g., "Google API", "Mock Engine")
         string ProviderName { get; }
 
-        // Translates a given text between source and target languages
+        // Existing synchronous method for backward compatibility / fallback
         string Translate(string text, Language sourceLang, Language targetLang);
+
+        // NEW: Asynchronous method for non-blocking network I/O operations
+        Task<string> TranslateAsync(string text, Language sourceLang, Language targetLang);
     }
 }
