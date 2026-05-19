@@ -27,5 +27,9 @@ namespace MultiLangDicApp.Core.Models
             Id = Guid.NewGuid();
             Translations = new Dictionary<string, string>();
         }
+        public override string ToString()
+        {
+            return $"{Text} ({SourceLanguage.IsoCode})";
+        }
     }
 }

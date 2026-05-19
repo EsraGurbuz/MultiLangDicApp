@@ -1,3 +1,4 @@
+using MultiLangDicApp.UI;
 namespace MultiLangDicApp
 {
     internal static class Program
