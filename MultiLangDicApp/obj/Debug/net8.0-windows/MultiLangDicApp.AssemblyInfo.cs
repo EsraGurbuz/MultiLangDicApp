@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MultiLangDicApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2eed357bf64bde0a417ab062d3396c25e6994927")]
 [assembly: System.Reflection.AssemblyProductAttribute("MultiLangDicApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MultiLangDicApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,17 @@
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\bin\Debug\net8.0-windows\MultiLangDicApp.exe
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\bin\Debug\net8.0-windows\MultiLangDicApp.deps.json
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\bin\Debug\net8.0-windows\MultiLangDicApp.runtimeconfig.json
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\bin\Debug\net8.0-windows\MultiLangDicApp.dll
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\bin\Debug\net8.0-windows\MultiLangDicApp.pdb
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.MainForm.resources
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.csproj.GenerateResource.cache
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.AssemblyInfoInputs.cache
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.AssemblyInfo.cs
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.csproj.CoreCompileInputs.cache
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.sourcelink.json
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.dll
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\refint\MultiLangDicApp.dll
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.pdb
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\MultiLangDicApp.genruntimeconfig.cache
+C:\Users\Esra\source\repos\MultiLangDicApp\MultiLangDicApp\obj\Debug\net8.0-windows\ref\MultiLangDicApp.dll
